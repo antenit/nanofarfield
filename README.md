@@ -3,7 +3,7 @@
 **NanoFarField** is an antenna measurement system that enables reliable far-field radiation-pattern and gain measurements for students, educators, researchers, engineers, and makers. Combining a precision motorized rotation platform, an integrated RF amplifier–limiter module, and measurement software that synchronizes **NanoVNA**, **LiteVNA**, or **LibreVNA** captures with angular metadata, NanoFarField produces polar and Cartesian radiation patterns with time gating — without investing in expensive commercial measurement systems or dedicated anechoic chambers.
 
 <p align="center">
-  <img src="images/nanofarfield-kit-contents.jpg" alt="NanoFarField kit contents" width="760">
+  <img src="images/kit-contents.jpg" alt="NanoFarField kit contents" width="760">
 </p>
 
 NanoFarField is designed and manufactured by **Antenom Antenna Technologies** ([Anten'it](https://www.antenit.com)).
