@@ -2,7 +2,7 @@ Item,Category,Part Name,Qty,Material / Specification,Reference File,Notes
 1,Open Hardware Flange,RX_Flange,1,"ABS, FDM 3D print (15% infill)",hardware/flanges/RX_Flange.stp,Standard rotating AUT flange for RX positioner
 2,Open Hardware Flange,RX_Flange_Omni_Antennas,1,"ABS, FDM 3D print (15% infill)",hardware/flanges/RX_Flange_Omni_Antennas.stp,Rotating AUT flange for omnidirectional antennas
 3,Open Hardware Flange,TX_Flange,1,"ABS, FDM 3D print (15% infill)",hardware/flanges/TX_Flange.stp,Fixed transmitter antenna mast flange
-4,Open Hardware Flange,Referance_Flange,1,"ABS, FDM 3D print (15% infill)",hardware/flanges/Referance_Flange.stp,Reference antenna mounting flange
+4,Open Hardware Flange,Referance_Flange,2,"ABS, FDM 3D print (15% infill)",hardware/flanges/Referance_Flange.stp,Reference antenna mounting flange
 5,Open Hardware Flange,Antenna_Holder(RX&TX),2,"ABS, FDM 3D print (15% infill)",hardware/flanges/Antenna_Holder(RX&TX).stp,Universal 100 x 100 mm antenna mounting plate (RX and TX)
 6,System Assembly,Controller Unit,1,"Pre-assembled with 50-6000 MHz RF amplifier-limiter (~26 dB)",docs/NanoFarField_Datasheet.pdf,21.2 x 16.4 x 4.0 cm; USB PC / USB-C motor / SMA RF
 7,System Assembly,Motorized Azimuth Positioner (RX),1,"Pre-assembled 1-axis motorized positioner (0-360 deg, 1.5 kg max load)",docs/NanoFarField_Datasheet.pdf,10.0 x 8.9 x 26.2 cm; tripod-mountable
@@ -14,7 +14,7 @@ Item,Category,Part Name,Qty,Material / Specification,Reference File,Notes
 13,Data Cable,USB PC Cable (2.0 m),1,"USB data cable",,Connects Controller Unit to host PC
 14,Data Cable,USB Type-C Motor Cable (2.0 m),1,"USB Type-C to Type-C cable",,Connects Controller Unit to RX positioner
 15,Data Cable,USB VNA Data Cable (2.0 m),1,"USB Type-C to USB-A cable",,Connects VNA to host PC
-16,Fasteners,Mounting Hardware Kit,1,"ISO M3 screws, M3 butterfly screws, nuts",,Secures flanges and antenna holders
+16,Fasteners,Mounting Hardware Kit,1,"M3x16 plastic (nylon) screws, M3 butterfly screws, nuts",,Secures flanges and antenna holders
 17,Accessory,Carry Bag,1,"Padded transport bag",,Portable field carry bag
 18,Documentation,Safety Information Insert,1,"Printed English and German leaflets",docs/compliance/Safety_Information_EN.pdf,CE/UKCA safety insert
 19,Reference Antenna,Anten'it LPDA 900-2500 MHz,2,"Log-periodic dipole array, 50 Ohm SMA",docs/Antenit-LPDA-900-2500MHz.xlsx,Reference antenna pair (low band)

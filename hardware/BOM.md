@@ -13,7 +13,7 @@ All flange CAD files are published in [`flanges/`](flanges) in `.stp` (STEP) for
 | 1 | `RX_Flange` | 1 | ABS, FDM 3D print (15% infill) | `flanges/RX_Flange.stp` | Standard rotating AUT flange for RX positioner |
 | 2 | `RX_Flange_Omni_Antennas` | 1 | ABS, FDM 3D print (15% infill) | `flanges/RX_Flange_Omni_Antennas.stp` | Rotating AUT flange for omnidirectional antennas |
 | 3 | `TX_Flange` | 1 | ABS, FDM 3D print (15% infill) | `flanges/TX_Flange.stp` | Fixed transmitter antenna mast flange |
-| 4 | `Referance_Flange` | 1 | ABS, FDM 3D print (15% infill) | `flanges/Referance_Flange.stp` | Reference antenna mounting flange |
+| 4 | `Referance_Flange` | 2 | ABS, FDM 3D print (15% infill) | `flanges/Referance_Flange.stp` | Reference antenna mounting flange |
 | 5 | `Antenna_Holder(RX&TX)` | 2 | ABS, FDM 3D print (15% infill) | `flanges/Antenna_Holder(RX&TX).stp` | Universal 100 × 100 mm antenna mounting plate (RX & TX) |
 
 ## 2. NanoFarField System Assemblies (Included in Kit)
@@ -35,7 +35,7 @@ All flange CAD files are published in [`flanges/`](flanges) in `.stp` (STEP) for
 | 13 | PC Data Cable | 1 | 2.0 m USB data cable | Connects Controller Unit to host PC |
 | 14 | Motor Interconnect Cable | 1 | 2.0 m USB Type-C to Type-C cable | Connects Controller Unit to RX positioner |
 | 15 | VNA Data Cable | 1 | 2.0 m USB Type-C to USB-A cable | Connects VNA to host PC |
-| 16 | Mounting Hardware Kit | 1 set | ISO metric M3 screws (e.g., M3×12), M3 butterfly screws, nuts | Secures flanges and antenna holders |
+| 16 | Mounting Hardware Kit | 1 set | M3×16 plastic (nylon) screws, M3 butterfly screws, nuts | Secures flanges and antenna holders |
 | 17 | Carry Bag | 1 | Padded portable transport bag | Fits full NanoFarField kit for field measurements |
 | 18 | Printed Safety Information | 1 | English and German safety leaflets | Also in [`../docs/compliance/`](../docs/compliance) |
 
