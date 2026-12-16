@@ -14,7 +14,7 @@ All flange CAD files are published in [`flanges/`](flanges) in `.stp` (STEP) for
 | 2 | `RX_Flange_Omni_Antennas` | 1 | ABS, FDM 3D print (15% infill) | `flanges/RX_Flange_Omni_Antennas.stp` | Rotating AUT flange for omnidirectional antennas |
 | 3 | `TX_Flange` | 1 | ABS, FDM 3D print (15% infill) | `flanges/TX_Flange.stp` | Fixed transmitter antenna mast flange |
 | 4 | `Referance_Flange` | 2 | ABS, FDM 3D print (15% infill) | `flanges/Referance_Flange.stp` | Reference antenna mounting flange |
-| 5 | `Antenna_Holder(RX&TX)` | 2 | ABS, FDM 3D print (15% infill) | `flanges/Antenna_Holder(RX&TX).stp` | Universal 100 × 100 mm antenna mounting plate (RX & TX) |
+| 5 | `Antenna_Holder(RX&TX)` | 3 | ABS, FDM 3D print (15% infill) | `flanges/Antenna_Holder(RX&TX).stp` | Universal 100 × 100 mm antenna mounting plate (RX, RX Omni & TX) |
 
 ## 2. NanoFarField System Assemblies (Included in Kit)
 
