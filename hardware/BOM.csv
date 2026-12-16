@@ -1,9 +1,9 @@
 Item,Category,Part Name,Qty,Material / Specification,Reference File,Notes
-1,Open Hardware Flange,RX_Flange,1,"ABS, FDM 3D print",hardware/flanges/RX_Flange.stp,Standard rotating AUT flange for RX positioner
-2,Open Hardware Flange,RX_Flange_Omni_Antennas,1,"ABS, FDM 3D print",hardware/flanges/RX_Flange_Omni_Antennas.stp,Rotating AUT flange for omnidirectional antennas
-3,Open Hardware Flange,TX_Flange,1,"ABS, FDM 3D print",hardware/flanges/TX_Flange.stp,Fixed transmitter antenna mast flange
-4,Open Hardware Flange,Referance_Flange,1,"ABS, FDM 3D print",hardware/flanges/Referance_Flange.stp,Reference antenna mounting flange
-5,Open Hardware Flange,Antenna_Holder(RX&TX),2,"ABS, FDM 3D print",hardware/flanges/Antenna_Holder(RX&TX).stp,Universal 100 x 100 mm antenna mounting plate (RX and TX)
+1,Open Hardware Flange,RX_Flange,1,"ABS, FDM 3D print (15% infill)",hardware/flanges/RX_Flange.stp,Standard rotating AUT flange for RX positioner
+2,Open Hardware Flange,RX_Flange_Omni_Antennas,1,"ABS, FDM 3D print (15% infill)",hardware/flanges/RX_Flange_Omni_Antennas.stp,Rotating AUT flange for omnidirectional antennas
+3,Open Hardware Flange,TX_Flange,1,"ABS, FDM 3D print (15% infill)",hardware/flanges/TX_Flange.stp,Fixed transmitter antenna mast flange
+4,Open Hardware Flange,Referance_Flange,1,"ABS, FDM 3D print (15% infill)",hardware/flanges/Referance_Flange.stp,Reference antenna mounting flange
+5,Open Hardware Flange,Antenna_Holder(RX&TX),2,"ABS, FDM 3D print (15% infill)",hardware/flanges/Antenna_Holder(RX&TX).stp,Universal 100 x 100 mm antenna mounting plate (RX and TX)
 6,System Assembly,Controller Unit,1,"Pre-assembled with 50-6000 MHz RF amplifier-limiter (~26 dB)",docs/NanoFarField_Datasheet.pdf,21.2 x 16.4 x 4.0 cm; USB PC / USB-C motor / SMA RF
 7,System Assembly,Motorized Azimuth Positioner (RX),1,"Pre-assembled 1-axis motorized positioner (0-360 deg, 1.5 kg max load)",docs/NanoFarField_Datasheet.pdf,10.0 x 8.9 x 26.2 cm; tripod-mountable
 8,Power Supply,12 V / 3 A AC-DC Power Adapter,1,"100-240 V AC input, 12 V DC 3 A output, CE/LVD/EMC",,External power adapter

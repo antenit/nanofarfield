@@ -10,11 +10,11 @@ All flange CAD files are published in [`flanges/`](flanges) in `.stp` (STEP) for
 
 | Item | Part Name | Qty | Material / Process | CAD File | Purpose |
 | :---: | --- | :---: | --- | --- | --- |
-| 1 | `RX_Flange` | 1 | ABS, FDM 3D print | `flanges/RX_Flange.stp` | Standard rotating AUT flange for RX positioner |
-| 2 | `RX_Flange_Omni_Antennas` | 1 | ABS, FDM 3D print | `flanges/RX_Flange_Omni_Antennas.stp` | Rotating AUT flange for omnidirectional antennas |
-| 3 | `TX_Flange` | 1 | ABS, FDM 3D print | `flanges/TX_Flange.stp` | Fixed transmitter antenna mast flange |
-| 4 | `Referance_Flange` | 1 | ABS, FDM 3D print | `flanges/Referance_Flange.stp` | Reference antenna mounting flange |
-| 5 | `Antenna_Holder(RX&TX)` | 2 | ABS, FDM 3D print | `flanges/Antenna_Holder(RX&TX).stp` | Universal 100 × 100 mm antenna mounting plate (RX & TX) |
+| 1 | `RX_Flange` | 1 | ABS, FDM 3D print (15% infill) | `flanges/RX_Flange.stp` | Standard rotating AUT flange for RX positioner |
+| 2 | `RX_Flange_Omni_Antennas` | 1 | ABS, FDM 3D print (15% infill) | `flanges/RX_Flange_Omni_Antennas.stp` | Rotating AUT flange for omnidirectional antennas |
+| 3 | `TX_Flange` | 1 | ABS, FDM 3D print (15% infill) | `flanges/TX_Flange.stp` | Fixed transmitter antenna mast flange |
+| 4 | `Referance_Flange` | 1 | ABS, FDM 3D print (15% infill) | `flanges/Referance_Flange.stp` | Reference antenna mounting flange |
+| 5 | `Antenna_Holder(RX&TX)` | 2 | ABS, FDM 3D print (15% infill) | `flanges/Antenna_Holder(RX&TX).stp` | Universal 100 × 100 mm antenna mounting plate (RX & TX) |
 
 ## 2. NanoFarField System Assemblies (Included in Kit)
 
@@ -51,4 +51,3 @@ All flange CAD files are published in [`flanges/`](flanges) in `.stp` (STEP) for
 | --- | --- | --- |
 | Vector Network Analyzer (VNA) | NanoVNA, LiteVNA, or LibreVNA | 2-port VNA; usable frequency range depends on VNA |
 | Windows PC | Windows 10 or Windows 11 with USB port | Runs licensed NanoFarField measurement software |
-| Portable Power Bank *(optional)* | USB-C PD power bank + 12 V PD trigger cable | Enables battery-powered outdoor measurements |
