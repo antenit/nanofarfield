@@ -2,8 +2,6 @@
 
 This directory contains the open-source 3D-printable **antenna mounting flanges and adapters** for the **NanoFarField** antenna measurement system, along with the system Bill of Materials.
 
-All CAD files in [`flanges/`](flanges) are licensed under **CERN-OHL-S-2.0** (see [`../LICENSE`](../LICENSE)).
-
 ---
 
 ## Antenna Mounting Flanges (`hardware/flanges/`)
