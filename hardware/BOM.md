@@ -6,15 +6,15 @@ A machine-readable copy of this table is available in [`BOM.csv`](BOM.csv).
 
 ## 1. Open-Source 3D-Printable Antenna Mounting Flanges
 
-All flange CAD files are published in [`flanges/`](flanges) in both `.stp` and `.stl` formats.
+All flange CAD files are published in [`flanges/`](flanges) in `.stp` (STEP) format.
 
-| Item | Part Name | Qty | Material / Process | CAD Files | Purpose |
+| Item | Part Name | Qty | Material / Process | CAD File | Purpose |
 | :---: | --- | :---: | --- | --- | --- |
-| 1 | `RX_Flange` | 1 | ABS, FDM 3D print | `flanges/RX_Flange.stp` / `.stl` | Standard rotating AUT flange for RX positioner |
-| 2 | `RX_Flange_Omni_Antennas` | 1 | ABS, FDM 3D print | `flanges/RX_Flange_Omni_Antennas.stp` / `.stl` | Rotating AUT flange for omnidirectional antennas |
-| 3 | `TX_Flange` | 1 | ABS, FDM 3D print | `flanges/TX_Flange.stp` / `.stl` | Fixed transmitter antenna mast flange |
-| 4 | `Referance_Flange` | 1 | ABS, FDM 3D print | `flanges/Referance_Flange.stp` / `.stl` | Reference antenna mounting flange |
-| 5 | `Antenna_Holder(RX&TX)` | 2 | ABS, FDM 3D print | `flanges/Antenna_Holder(RX&TX).stp` / `.stl` | Universal 100 × 100 mm antenna mounting plate (RX & TX) |
+| 1 | `RX_Flange` | 1 | ABS, FDM 3D print | `flanges/RX_Flange.stp` | Standard rotating AUT flange for RX positioner |
+| 2 | `RX_Flange_Omni_Antennas` | 1 | ABS, FDM 3D print | `flanges/RX_Flange_Omni_Antennas.stp` | Rotating AUT flange for omnidirectional antennas |
+| 3 | `TX_Flange` | 1 | ABS, FDM 3D print | `flanges/TX_Flange.stp` | Fixed transmitter antenna mast flange |
+| 4 | `Referance_Flange` | 1 | ABS, FDM 3D print | `flanges/Referance_Flange.stp` | Reference antenna mounting flange |
+| 5 | `Antenna_Holder(RX&TX)` | 2 | ABS, FDM 3D print | `flanges/Antenna_Holder(RX&TX).stp` | Universal 100 × 100 mm antenna mounting plate (RX & TX) |
 
 ## 2. NanoFarField System Assemblies (Included in Kit)
 
