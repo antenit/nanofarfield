@@ -64,9 +64,9 @@ See [`docs/NanoFarField_Datasheet.pdf`](docs/NanoFarField_Datasheet.pdf) for the
 NanoFarField pairs a compact motorized azimuth positioner and an integrated controller/RF front-end with automated measurement software:
 
 <p align="center">
-  <img src="images/sw-polar.jpg" alt="Polar radiation pattern" width="245">
-  <img src="images/sw-cartesian.jpg" alt="Cartesian radiation pattern" width="245">
-  <img src="images/sw-timegating.jpg" alt="Time gating analyzer" width="245">
+  <img src="images/sw-polar.jpg" alt="Polar radiation pattern" height="185">
+  <img src="images/sw-cartesian.jpg" alt="Cartesian radiation pattern" height="185">
+  <img src="images/sw-timegating.jpg" alt="Time gating analyzer" height="185">
 </p>
 
 ---
