@@ -27,7 +27,7 @@ All 6 open-source flange and adapter models in [`../hardware/flanges/`](../hardw
 
 - **Dielectric impact:** Production parts are printed in **ABS at 15% infill** to keep the fixture lightweight and minimize dielectric loading near the antenna under test. Avoid carbon-fiber or metal-filled filaments, as conductive fillers can perturb radiation patterns at GHz frequencies.
 - **Fastener clearances:** Verify ISO M3 screw holes and butterfly-screw mounting slots before installing on the tripods and positioner coupling.
-- **Load rating:** Keep the Antenna Under Test (AUT) mass within the **1.5 kg** maximum rating and balanced close to the rotation axis.
+- **Load rating:** Keep the Antenna Under Test (AUT) mass within the **1 kg** maximum rating and balanced close to the rotation axis.
 
 ---
 
