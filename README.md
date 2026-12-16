@@ -22,7 +22,7 @@ This repository hosts the **open-source 3D-printable antenna mounting flanges an
 
 | Path | Description |
 | --- | --- |
-| [`hardware/flanges/`](hardware/flanges) | Open-source 3D-printable antenna mounting flanges and universal antenna holder (`.stp` + `.stl`) |
+| [`hardware/flanges/`](hardware/flanges) | Open-source 3D-printable antenna mounting flanges and universal antenna holder (`.stp`) |
 | [`hardware/README.md`](hardware/README.md) | Flange catalog, dimensions, 3D printing parameters, and custom adapter design notes |
 | [`hardware/BOM.md`](hardware/BOM.md) / [`BOM.csv`](hardware/BOM.csv) | Kit Bill of Materials & printable flange part list |
 | [`docs/`](docs) | User manual, datasheet, 3D-printing guide, LPDA reference antenna gain tables, and CE/UKCA compliance documents |
@@ -58,7 +58,7 @@ See [`docs/NanoFarField_Datasheet.pdf`](docs/NanoFarField_Datasheet.pdf) for the
 ## System Overview
 
 <p align="center">
-  <img src="images/system.png" alt="NanoFarField system overview" width="560">
+  <img src="images/nanofarfield-system-overview.jpg" alt="NanoFarField system overview" width="720">
 </p>
 
 NanoFarField pairs a compact motorized azimuth positioner and an integrated controller/RF front-end with automated measurement software:
@@ -73,7 +73,7 @@ NanoFarField pairs a compact motorized azimuth positioner and an integrated cont
 
 ## Customizing & Printing Antenna Flanges
 
-- All antenna mounting flanges in [`hardware/flanges/`](hardware/flanges) are provided in both editable **STEP (`.stp`)** and ready-to-slice **STL (`.stl`)** formats so you can print replacements or adapt the mounting interface for custom antennas (patch, horn, dipole, Yagi, monopole, etc.).
+- All antenna mounting flanges in [`hardware/flanges/`](hardware/flanges) are provided in editable **STEP (`.stp`)** format so you can slice them directly or adapt the mounting interface for custom antennas (patch, horn, dipole, Yagi, monopole, etc.).
 - Part filenames match Section 3.2.4 of [`docs/NanoFarField_Manual.pdf`](docs/NanoFarField_Manual.pdf).
 - See [`hardware/README.md`](hardware/README.md) and [`docs/MANUFACTURING.md`](docs/MANUFACTURING.md) for recommended materials (ABS / ASA / PETG) and slicer parameters.
 
