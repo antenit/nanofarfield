@@ -1,6 +1,6 @@
 # NanoFarField
 
-**NanoFarField** is a compact, single-axis (azimuth) far-field antenna measurement system that turns widely available, low-cost Vector Network Analyzers (**NanoVNA**, **LiteVNA**, and **LibreVNA**) into an automated antenna range. Combining a motorized azimuth positioner, an integrated RF amplifier–limiter front-end, and measurement software with time gating, NanoFarField captures antenna gain and radiation patterns in minutes — without requiring an anechoic chamber.
+**NanoFarField** is an antenna measurement system that enables reliable far-field radiation-pattern and gain measurements for students, educators, researchers, engineers, and makers. Combining a precision motorized rotation platform, an integrated RF amplifier–limiter module, and measurement software that synchronizes **NanoVNA**, **LiteVNA**, or **LibreVNA** captures with angular metadata, NanoFarField produces polar and Cartesian radiation patterns with time gating — without investing in expensive commercial measurement systems or dedicated anechoic chambers.
 
 <p align="center">
   <img src="images/nanofarfield-kit-contents.jpg" alt="NanoFarField kit contents" width="760">
@@ -43,7 +43,7 @@ This repository hosts the **open-source 3D-printable antenna mounting flanges an
 | **RF Interface** | SMA connectors, 50 Ω |
 | **Far-Field Cuts** | E-plane and H-plane (via antenna orientation) |
 | **Maximum Antenna Load** | 1.5 kg |
-| **Power Supply** | 12 V DC, 3 A (100–240 V AC adapter included) or USB-C PD power bank (with 12 V trigger cable) |
+| **Power Supply** | 12 V DC, 3 A (100–240 V AC adapter included) |
 | **Interfaces** | USB (PC), USB Type-C (motor), SMA (RF) |
 | **Dimensions — Controller Unit** | 21.2 × 16.4 × 4.0 cm (8.3 × 6.5 × 1.6 in) |
 | **Dimensions — RX Positioner** | 10.0 × 8.9 × 26.2 cm (3.9 × 3.5 × 10.3 in) |
@@ -75,7 +75,8 @@ NanoFarField pairs a compact motorized azimuth positioner and an integrated cont
 
 - All antenna mounting flanges in [`hardware/flanges/`](hardware/flanges) are provided in editable **STEP (`.stp`)** format so you can slice them directly or adapt the mounting interface for custom antennas (patch, horn, dipole, Yagi, monopole, etc.).
 - Part filenames match Section 3.2.4 of [`docs/NanoFarField_Manual.pdf`](docs/NanoFarField_Manual.pdf).
-- See [`hardware/README.md`](hardware/README.md) and [`docs/MANUFACTURING.md`](docs/MANUFACTURING.md) for recommended materials (ABS / ASA / PETG) and slicer parameters.
+- All 3D-printed mechanical parts and flanges are produced in **ABS with 15% infill**.
+- See [`hardware/README.md`](hardware/README.md) and [`docs/MANUFACTURING.md`](docs/MANUFACTURING.md) for printing and assembly details.
 
 ---
 
