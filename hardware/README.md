@@ -15,6 +15,7 @@ Each part is provided as an editable **STEP (`.stp`)** CAD file (ready for slici
 | `TX_Flange` | `TX_Flange.stp` | 84.8 × 48.1 × 227.7 | 3D print (ABS, 15% infill) | 1 | Fixed transmitter antenna mast flange mounted on the TX tripod |
 | `Referance_Flange` | `Referance_Flange.stp` | 64.5 × 168.0 × 114.0 | 3D print (ABS, 15% infill) | 2 | Reference antenna mounting flange |
 | `Antenna_Holder(RX&TX)` | `Antenna_Holder(RX&TX).stp` | 100.0 × 8.8 × 100.0 | 3D print (ABS, 15% infill) | 3 | Universal 100 × 100 mm antenna mounting plate (attaches to RX, RX Omni, and TX flanges) |
+| `Tripod_Mount(RX&TX)` | `Tripod_Mount(RX&TX).stp` | 84.8 × 48.1 × 28.4 | 3D print (ABS, 15% infill) | 2 | Tripod mounting bracket (one each for the RX and TX tripods) |
 
 > **Naming convention:** Part filenames intentionally match Section 3.2.4 (*Plastic Parts for Antenna Holder*) of [`../docs/NanoFarField_Manual.pdf`](../docs/NanoFarField_Manual.pdf) so installation diagrams map 1-to-1 to the CAD files.
 

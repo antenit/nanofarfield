@@ -4,18 +4,19 @@ Item,Category,Part Name,Qty,Material / Specification,Reference File,Notes
 3,Open Hardware Flange,TX_Flange,1,"ABS, FDM 3D print (15% infill)",hardware/flanges/TX_Flange.stp,Fixed transmitter antenna mast flange
 4,Open Hardware Flange,Referance_Flange,2,"ABS, FDM 3D print (15% infill)",hardware/flanges/Referance_Flange.stp,Reference antenna mounting flange
 5,Open Hardware Flange,Antenna_Holder(RX&TX),3,"ABS, FDM 3D print (15% infill)",hardware/flanges/Antenna_Holder(RX&TX).stp,"Universal 100 x 100 mm antenna mounting plate (RX, RX Omni, and TX)"
-6,System Assembly,Controller Unit,1,"Pre-assembled with 50-6000 MHz RF amplifier-limiter (~26 dB)",docs/NanoFarField_Datasheet.pdf,21.2 x 16.4 x 4.0 cm; USB PC / USB-C motor / SMA RF
-7,System Assembly,Motorized Azimuth Positioner (RX),1,"Pre-assembled 1-axis motorized positioner (0-360 deg, 1.5 kg max load)",docs/NanoFarField_Datasheet.pdf,10.0 x 8.9 x 26.2 cm; tripod-mountable
-8,Power Supply,12 V / 3 A AC-DC Power Adapter,1,"100-240 V AC input, 12 V DC 3 A output, CE/LVD/EMC",,External power adapter
-9,Mechanical Accessory,Tripods,2,"Lightweight extendable tripods (~80 cm height)",,Supports RX positioner and TX mount
-10,RF Cable,SMA-SMA Coaxial Cable (0.3 m),1,"50 Ohm SMA male to SMA male",,Connects VNA to integrated amplifier input
-11,RF Cable,SMA-SMA Coaxial Cable (1.0 m),1,"50 Ohm SMA male to SMA male",,Connects controller to fixed TX antenna
-12,RF Cable,SMA-SMA Coaxial Cable (2.0 m),1,"50 Ohm SMA male to SMA male",,Connects controller to rotating RX antenna
-13,Data Cable,USB PC Cable (2.0 m),1,"USB data cable",,Connects Controller Unit to host PC
-14,Data Cable,USB Type-C Motor Cable (2.0 m),1,"USB Type-C to Type-C cable",,Connects Controller Unit to RX positioner
-15,Data Cable,USB VNA Data Cable (2.0 m),1,"USB Type-C to USB-A cable",,Connects VNA to host PC
-16,Fasteners,Mounting Hardware Kit,1,"M3x16 plastic (nylon) screws, M3 butterfly screws, nuts",,Secures flanges and antenna holders
-17,Accessory,Carry Bag,1,"Padded transport bag",,Portable field carry bag
-18,Documentation,Safety Information Insert,1,"Printed English and German leaflets",docs/compliance/Safety_Information_EN.pdf,CE/UKCA safety insert
-19,Reference Antenna,Anten'it LPDA 900-2500 MHz,2,"Log-periodic dipole array, 50 Ohm SMA",docs/Antenit-LPDA-900-2500MHz.xlsx,Reference antenna pair (low band)
-20,Reference Antenna,Anten'it LPDA 2000-6000 MHz,2,"Log-periodic dipole array, 50 Ohm SMA",docs/Antenit-LPDA-2000-6000MHz.xlsx,Reference antenna pair (high band)
+6,Open Hardware Flange,Tripod_Mount(RX&TX),2,"ABS, FDM 3D print (15% infill)",hardware/flanges/Tripod_Mount(RX&TX).stp,Tripod mounting bracket (RX and TX tripods)
+7,System Assembly,Controller Unit,1,"Pre-assembled with 50-6000 MHz RF amplifier-limiter (~26 dB)",docs/NanoFarField_Datasheet.pdf,21.2 x 16.4 x 4.0 cm; USB PC / USB-C motor / SMA RF
+8,System Assembly,Motorized Azimuth Positioner (RX),1,"Pre-assembled 1-axis motorized positioner (0-360 deg, 1.5 kg max load)",docs/NanoFarField_Datasheet.pdf,10.0 x 8.9 x 26.2 cm; tripod-mountable
+9,Power Supply,12 V / 3 A AC-DC Power Adapter,1,"100-240 V AC input, 12 V DC 3 A output, CE/LVD/EMC",,External power adapter
+10,Mechanical Accessory,Tripods,2,"Lightweight extendable tripods (~80 cm height)",,Supports RX positioner and TX mount
+11,RF Cable,SMA-SMA Coaxial Cable (0.3 m),1,"50 Ohm SMA male to SMA male",,Connects VNA to integrated amplifier input
+12,RF Cable,SMA-SMA Coaxial Cable (1.0 m),1,"50 Ohm SMA male to SMA male",,Connects controller to fixed TX antenna
+13,RF Cable,SMA-SMA Coaxial Cable (2.0 m),1,"50 Ohm SMA male to SMA male",,Connects controller to rotating RX antenna
+14,Data Cable,USB PC Cable (2.0 m),1,"USB data cable",,Connects Controller Unit to host PC
+15,Data Cable,USB Type-C Motor Cable (2.0 m),1,"USB Type-C to Type-C cable",,Connects Controller Unit to RX positioner
+16,Data Cable,USB VNA Data Cable (2.0 m),1,"USB Type-C to USB-A cable",,Connects VNA to host PC
+17,Fasteners,Mounting Hardware Kit,1,"M3x16 plastic (nylon) screws, M3 butterfly screws, nuts",,Secures flanges and antenna holders
+18,Accessory,Carry Bag,1,"Padded transport bag",,Portable field carry bag
+19,Documentation,Safety Information Insert,1,"Printed English and German leaflets",docs/compliance/Safety_Information_EN.pdf,CE/UKCA safety insert
+20,Reference Antenna,Anten'it LPDA 900-2500 MHz,2,"Log-periodic dipole array, 50 Ohm SMA",docs/Antenit-LPDA-900-2500MHz.xlsx,Reference antenna pair (low band)
+21,Reference Antenna,Anten'it LPDA 2000-6000 MHz,2,"Log-periodic dipole array, 50 Ohm SMA",docs/Antenit-LPDA-2000-6000MHz.xlsx,Reference antenna pair (high band)
