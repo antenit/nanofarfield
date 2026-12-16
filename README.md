@@ -86,15 +86,6 @@ The NanoFarField desktop measurement software (Windows 10 & 11) is a **proprieta
 
 ---
 
-## Licensing
-
-- **Open hardware CAD files** (`hardware/flanges/`): Licensed under the **[CERN Open Hardware Licence Version 2 – Strongly Reciprocal (CERN-OHL-S-2.0)](LICENSE)**.
-- **Documentation, tables, and images** (`docs/`, `datasets/`, `images/`, and Markdown files): Licensed under **[Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE-DOCS)**.
-- **Measurement software & internal controller electronics:** Proprietary; not covered by the open licenses above.
-- **Trademarks:** "NanoFarField", "Anten'it", and "Antenom" are trademarks of Antenom Antenna Technologies. No trademark license is granted by the open licenses above.
-
----
-
 ## Support & Community
 
 - **Hardware questions & issue reports:** Open an issue via [GitHub Issues](../../issues).
