@@ -8,11 +8,11 @@ This document provides fabrication and 3D-printing guidelines for the open-sourc
 
 All 5 open-source flange and adapter models in [`../hardware/flanges/`](../hardware/flanges) are produced by FDM 3D printing:
 
-- `RX_Flange.stp` / `.stl`
-- `RX_Flange_Omni_Antennas.stp` / `.stl`
-- `TX_Flange.stp` / `.stl`
-- `Referance_Flange.stp` / `.stl`
-- `Antenna_Holder(RX&TX).stp` / `.stl`
+- `RX_Flange.stp`
+- `RX_Flange_Omni_Antennas.stp`
+- `TX_Flange.stp`
+- `Referance_Flange.stp`
+- `Antenna_Holder(RX&TX).stp`
 
 ### Recommended Print Parameters
 
