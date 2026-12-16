@@ -6,13 +6,14 @@ This document provides fabrication and 3D-printing guidelines for the open-sourc
 
 ## 1. 3D Printing the Antenna Mounting Flanges
 
-All 5 open-source flange and adapter models in [`../hardware/flanges/`](../hardware/flanges) are produced by FDM 3D printing:
+All 6 open-source flange and adapter models in [`../hardware/flanges/`](../hardware/flanges) are produced by FDM 3D printing:
 
 - `RX_Flange.stp`
 - `RX_Flange_Omni_Antennas.stp`
 - `TX_Flange.stp`
 - `Referance_Flange.stp`
 - `Antenna_Holder(RX&TX).stp`
+- `Tripod_Mount(RX&TX).stp`
 
 ### Production Print Parameters
 
