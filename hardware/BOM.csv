@@ -13,8 +13,9 @@ Item,Category,Part Name,Qty,Material / Specification,Reference File,Notes
 12,RF Cable,SMA-SMA Coaxial Cable (2.0 m),1,"50 Ohm SMA male to SMA male",,Connects controller to rotating RX antenna
 13,Data Cable,USB PC Cable (2.0 m),1,"USB data cable",,Connects Controller Unit to host PC
 14,Data Cable,USB Type-C Motor Cable (2.0 m),1,"USB Type-C to Type-C cable",,Connects Controller Unit to RX positioner
-15,Fasteners,Mounting Hardware Kit,1,"ISO M3 screws, M3 butterfly screws, nuts",,Secures flanges and antenna holders
-16,Accessory,Carry Bag,1,"Padded transport bag",,Portable field carry bag
-17,Documentation,Safety Information Insert,1,"Printed English and German leaflets",docs/compliance/Safety_Information_EN.pdf,CE/UKCA safety insert
-18,Reference Antenna,Anten'it LPDA 900-2500 MHz,2,"Log-periodic dipole array, 50 Ohm SMA",docs/Antenit-LPDA-900-2500MHz.xlsx,Reference antenna pair (low band)
-19,Reference Antenna,Anten'it LPDA 2000-6000 MHz,2,"Log-periodic dipole array, 50 Ohm SMA",docs/Antenit-LPDA-2000-6000MHz.xlsx,Reference antenna pair (high band)
+15,Data Cable,USB VNA Data Cable (2.0 m),1,"USB Type-C to USB-A cable",,Connects VNA to host PC
+16,Fasteners,Mounting Hardware Kit,1,"ISO M3 screws, M3 butterfly screws, nuts",,Secures flanges and antenna holders
+17,Accessory,Carry Bag,1,"Padded transport bag",,Portable field carry bag
+18,Documentation,Safety Information Insert,1,"Printed English and German leaflets",docs/compliance/Safety_Information_EN.pdf,CE/UKCA safety insert
+19,Reference Antenna,Anten'it LPDA 900-2500 MHz,2,"Log-periodic dipole array, 50 Ohm SMA",docs/Antenit-LPDA-900-2500MHz.xlsx,Reference antenna pair (low band)
+20,Reference Antenna,Anten'it LPDA 2000-6000 MHz,2,"Log-periodic dipole array, 50 Ohm SMA",docs/Antenit-LPDA-2000-6000MHz.xlsx,Reference antenna pair (high band)

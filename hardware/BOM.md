@@ -34,16 +34,17 @@ All flange CAD files are published in [`flanges/`](flanges) in `.stp` (STEP) for
 | 12 | RF Coaxial Cable — RX Side | 1 | 2.0 m, 50 Ω SMA male to SMA male | Connects controller to rotating RX antenna |
 | 13 | PC Data Cable | 1 | 2.0 m USB data cable | Connects Controller Unit to host PC |
 | 14 | Motor Interconnect Cable | 1 | 2.0 m USB Type-C to Type-C cable | Connects Controller Unit to RX positioner |
-| 15 | Mounting Hardware Kit | 1 set | ISO metric M3 screws (e.g., M3×12), M3 butterfly screws, nuts | Secures flanges and antenna holders |
-| 16 | Carry Bag | 1 | Padded portable transport bag | Fits full NanoFarField kit for field measurements |
-| 17 | Printed Safety Information | 1 | English and German safety leaflets | Also in [`../docs/compliance/`](../docs/compliance) |
+| 15 | VNA Data Cable | 1 | 2.0 m USB Type-C to USB-A cable | Connects VNA to host PC |
+| 16 | Mounting Hardware Kit | 1 set | ISO metric M3 screws (e.g., M3×12), M3 butterfly screws, nuts | Secures flanges and antenna holders |
+| 17 | Carry Bag | 1 | Padded portable transport bag | Fits full NanoFarField kit for field measurements |
+| 18 | Printed Safety Information | 1 | English and German safety leaflets | Also in [`../docs/compliance/`](../docs/compliance) |
 
 ## 4. Reference Antennas (Anten'it LPDA Set)
 
 | Item | Component | Qty | Frequency Band | Gain Table |
 | :---: | --- | :---: | --- | --- |
-| 18 | Anten'it LPDA Reference Antenna (Low Band) | 2 | 900 – 2500 MHz | [`../docs/Antenit-LPDA-900-2500MHz.xlsx`](../docs/Antenit-LPDA-900-2500MHz.xlsx) |
-| 19 | Anten'it LPDA Reference Antenna (High Band) | 2 | 2000 – 6000 MHz | [`../docs/Antenit-LPDA-2000-6000MHz.xlsx`](../docs/Antenit-LPDA-2000-6000MHz.xlsx) |
+| 19 | Anten'it LPDA Reference Antenna (Low Band) | 2 | 900 – 2500 MHz | [`../docs/Antenit-LPDA-900-2500MHz.xlsx`](../docs/Antenit-LPDA-900-2500MHz.xlsx) |
+| 20 | Anten'it LPDA Reference Antenna (High Band) | 2 | 2000 – 6000 MHz | [`../docs/Antenit-LPDA-2000-6000MHz.xlsx`](../docs/Antenit-LPDA-2000-6000MHz.xlsx) |
 
 ## 5. User-Supplied Equipment (Not Included)
 
