@@ -22,7 +22,7 @@ All flange CAD files are published in [`flanges/`](flanges) in `.stp` (STEP) for
 | Item | Component | Qty | Specification / Key Details | Notes |
 | :---: | --- | :---: | --- | --- |
 | 7 | Controller Unit | 1 | Pre-assembled controller with integrated 50–6000 MHz RF amplifier–limiter (~26 dB typical gain) | 21.2 × 16.4 × 4.0 cm; USB (PC), USB-C (motor), SMA (RF) |
-| 8 | Motorized Azimuth Positioner (RX) | 1 | Pre-assembled 1-axis motorized positioner (0–360° continuous, 1°–180° step, 1.5 kg max load) | 10.0 × 8.9 × 26.2 cm; tripod-mountable |
+| 8 | Motorized Azimuth Positioner (RX) | 1 | Pre-assembled 1-axis motorized positioner (0–360° continuous, 1°–180° step, 1 kg max load) | 10.0 × 8.9 × 26.2 cm; tripod-mountable |
 | 9 | DC Power Adapter | 1 | 12 V DC, 3 A external AC/DC power supply (100–240 V AC input, CE/LVD/EMC certified) | Powers controller and motorized positioner |
 
 ## 3. Cables, Tripods, Fasteners & Accessories (Included in Kit)

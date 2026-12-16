@@ -27,7 +27,7 @@ To mount a custom antenna under test (AUT):
 
 1. Open `RX_Flange.stp` (or `Antenna_Holder(RX&TX).stp`) in FreeCAD, Fusion 360, SolidWorks, or Onshape.
 2. Preserve the M3 mounting hole pattern and motor-coupling interface so your fixture mates cleanly with the NanoFarField RX positioner.
-3. Keep the antenna's phase center aligned with the azimuth rotation axis and stay within the **1.5 kg** maximum load rating.
+3. Keep the antenna's phase center aligned with the azimuth rotation axis and stay within the **1 kg** maximum load rating.
 4. Use non-metallic fasteners (such as the included M3×16 plastic screws) near the radiating aperture when measuring sensitive high-frequency antennas.
 
 ---
