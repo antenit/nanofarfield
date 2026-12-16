@@ -42,7 +42,7 @@ This repository hosts the **open-source 3D-printable antenna mounting flanges an
 | **RF Amplifier–Limiter** | Integrated, typically 26 dB gain (50–6000 MHz) |
 | **RF Interface** | SMA connectors, 50 Ω |
 | **Far-Field Cuts** | E-plane and H-plane (via antenna orientation) |
-| **Maximum Antenna Load** | 1.5 kg |
+| **Maximum Antenna Load** | 1 kg |
 | **Power Supply** | 12 V DC, 3 A (100–240 V AC adapter included) |
 | **Interfaces** | USB (PC), USB Type-C (motor), SMA (RF) |
 | **Dimensions — Controller Unit** | 21.2 × 16.4 × 4.0 cm (8.3 × 6.5 × 1.6 in) |
